@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power Rangers Fan Page</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="estilos_generales.css">
+  <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header>
+    <h1>Power Rangers Fan Page</h1>
+    <nav>
+      <ul>
+        <li><a href="#temporadas">Temporadas</a></li>
+        <li><a href="#personajes">Personajes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero principal -->
+  <section class="hero" id="main-content">
+    <div class="hero-copy">
+      <h2>¡Que el poder te proteja!</h2>
+      <p>Explora temporadas, conoce a los personajes, descubre merchandising exclusivo y únete a la comunidad de fans.</p>
+    </div>
+  </section>
+
+  <!-- Sección: Misión y Visión -->
+<section id="mision-vision" class="secciones">
+  <div class="container">
+    <h2>Misión y Visión</h2>
+    <div class="mv-grid">
+      <article class="mv-card">
+        <h3>Misión</h3>
+        <p>
+          Inspirar a generaciones con historias de trabajo en equipo, 
+          diversidad y valentía, mostrando que hay héroes de varios colores 
+          cuando luchan por lo que es correcto.
+        </p>
+      </article>
+      <article class="mv-card">
+        <h3>Visión</h3>
+        <p>
+          Mantener viva la franquicia Power Rangers como un ícono cultural 
+          global, expandiendo su universo a nuevas audiencias a través de 
+          series, películas y productos que transmitan valores positivos.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <!-- Sección Temporadas -->
+  <section id="temporadas" class="secciones">
+    <h2>Temporadas destacadas</h2>
+    <p class="lead">Algunas de las sagas más recordadas por los fans.</p>
+
+    <!-- Logo principal de Power Rangers -->
+    <img src="logo-pr.png" alt="Logo Power Rangers" class="logo-temporadas">
+
+    <div class="cards">
+      <article class="card">
+        <img src="logo-mighty.png" alt="Logo Mighty Morphin" class="logo-temporada">
+        <h3>Mighty Morphin</h3>
+        <p>La serie que empezó todo: los Rangers originales y sus primeras batallas contra Rita Repulsa.</p>
+      </article>
+
+      <article class="card">
+        <img src="logo-dino.png" alt="Logo Dino Thunder" class="logo-temporada">
+        <h3>Dino Thunder</h3>
+        <p>Los Rangers usan el poder de los dinosaurios para detener a Mesogog, quien pretende regresar
+          al mundo a la época de los dinos.</p>
+      </article>
+
+      <article class="card">
+        <img src="logo-time.png" alt="Logo Time Force" class="logo-temporada">
+        <h3>Time Force</h3>
+        <p>Viajes en el tiempo, mutantes, un enfoque más serio y una gran historia.</p>
+      </article>
+
+      <article class="card">
+        <img src="logo-wild.png" alt="Logo Wild Force" class="logo-temporada">
+        <h3>Wild Force</h3>
+        <p>Orgs de distintos rangos, siendo su líder el Amo Org, buscan contaminar el mundo.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Segundo fondo -->
+  <section id="segundo-fondo" class="hero-secondary">
+    <div class="container">
+      <h2>Fan Art y Merchandising</h2>
+      <p>Explora ilustraciones, juguetes y coleccionables que los fans adoran.</p>
+    </div>
+  </section>
+
+  <!-- Sección Personajes -->
+  <section id="personajes" class="secciones">
+    <h2>Personajes icónicos</h2>
+    <p class="lead">Conoce a los Rangers y Villanos que marcaron generaciones.</p>
+
+    <div class="gallery">
+      <figure class="thumb">
+        <img src="char-red.jpg" alt="Red Mighty Morphin Ranger">
+        <figcaption>Red Mighty Morphin Ranger</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="char-green.jpg" alt="Green Mighty Morphin Ranger">
+        <figcaption>Green Mighty Morphin Ranger</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="char-wolf.jpg" alt="Lunar Wolf Ranger">
+        <figcaption>Lunar Wolf Ranger</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="char-ransik.jpg" alt="Ransik">
+        <figcaption>Ransik</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="char-zenaku.jpg" alt="Zen-Aku">
+        <figcaption>Zen-Aku</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="secciones">
+    <h2>Contacto</h2>
+    <form>
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Power Rangers Fan Page | Redes sociales: <a href="#">Facebook</a> | <a href="#">Twitter</a></p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
